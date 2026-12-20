@@ -54,3 +54,21 @@ El programa incorpora validaciones de datos, conversiones de tipos y manejo de e
 ## Limitaciones
 
 La agenda admite hasta 100 contactos. Los datos se almacenan temporalmente en memoria y se eliminan al finalizar la ejecución del programa.
+
+## Información académica
+
+- Estudiante: Viviana Alexandra Mota Alzamora.
+- Universidad: Universidad Estatal Amazónica.
+- Carrera: Tecnologías de la Información.
+- Asignatura: Estructura de Datos.
+- Docente: Mgs. Delfín Bernabé Ortega Tenezaca.
+- Práctico Experimental 01.
+
+## Uso de inteligencia artificial
+
+Se utilizó ChatGPT como herramienta de apoyo
+para comprender conceptos de Python, generar
+y revisar código, corregir errores y completar
+funcionalidades. El funcionamiento del programa
+se verificó mediante pruebas de ejecución
+en PyCharm.
