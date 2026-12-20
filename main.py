@@ -1,7 +1,8 @@
+# Biblioteca para el manejo de arreglos
 import numpy as np
 from dataclasses import dataclass
 
-
+# Registro de los ocho datos del contacto
 @dataclass
 class RegistroContacto:
     nombre: str
@@ -13,7 +14,7 @@ class RegistroContacto:
     relacion: str
     cotizacion: float
 
-
+# Clase encargada de almacenar y validar los datos del contacto
 class Contacto:
     def __init__(self, nombre: str, telefono: str, correo: str,
                  categoria: str, edad: int, favorito: bool,
@@ -115,12 +116,13 @@ class Contacto:
                                 self.__edad, self.__favorito,
                                 self.__relacion, self.__cotizacion)
 
-
+# Clase encargada de gestionar los contactos
 class Agenda:
     def __init__(self):
         self.__contactos = np.empty(100, dtype=object)
         self.__cantidad = 0
 
+# Registra un contacto y controla la capacidad del vector    
     def registrar_contacto(self, contacto: Contacto) -> None:
         if self.__cantidad < 100:
             self.__contactos[self.__cantidad] = contacto
@@ -141,6 +143,7 @@ class Agenda:
         print(f"Cotización estimada: ${registro.cotizacion:.2f}")
         print("-" * 45)
 
+ # Muestra los contactos almacenados
     def visualizar_contactos(self) -> None:
         if self.__cantidad == 0:
             print("No existen contactos registrados")
@@ -149,6 +152,7 @@ class Agenda:
                 contacto = self.__contactos[i]
                 self.mostrar_contacto(contacto)
 
+# Realiza una búsqueda secuencial por nombre
     def consultar_contacto(self, nombre: str) -> None:
         nombre = nombre.strip().lower()
         encontrado = False
@@ -161,6 +165,7 @@ class Agenda:
         if not encontrado:
             print("Contacto no encontrado")
 
+# Genera el reporte mediante una matriz de 3 x 2
     def reporte_resumen(self) -> None:
         # Filas: familia, trabajo y otro
         # Columnas: favoritos y no favoritos
